@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I’m Going Slightly Mad — Emil Kapinos</title>
+<meta name="description" content="I’m Going Slightly Mad. Acrylic on canvas, 60 × 40 cm, by Emil Kapinos. Inspired by Queen's I'm Going Slightly Mad.">
+<meta property="og:title" content="I’m Going Slightly Mad — Emil Kapinos">
+<meta property="og:description" content="A painting inspired by Queen's I'm Going Slightly Mad.">
+<meta property="og:image" content="painting.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1E34AA">
+<link rel="icon" href="detail-tear.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Armenian:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#05070F}
+body{font-family:Montserrat,'Noto Sans Armenian',sans-serif;color:#EEF2FF;-webkit-font-smoothing:antialiased}
+a{color:#EEF2FF}
+img{display:block;max-width:100%;height:auto}
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg img{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;object-fit:cover;filter:blur(6px) saturate(1.1)}
+.bg::after{content:"";position:absolute;inset:0;background:rgba(4,6,16,.3)}
+.page{position:relative;z-index:1}
+.wrap{max-width:720px;margin:0 auto;padding-left:24px;padding-right:24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;padding:12px 0 20px}
+.langs{display:flex;border:1px solid #EEF2FF}
+.langs button{min-width:44px;height:44px;padding:0 6px;border:0;background:transparent;color:#EEF2FF;font:500 12px Montserrat,sans-serif;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#EEF2FF;color:#05070F}
+.hero{padding-bottom:32px}
+.hero img{width:100%;aspect-ratio:1205/1587;object-fit:cover;box-shadow:0 0 0 1px rgba(238,242,255,.08),0 18px 40px -18px rgba(0,0,0,.8)}
+h1{margin:36px 0 0;font-size:34px;line-height:1.08;font-weight:500;letter-spacing:-.01em;color:#fff}
+.statement{background:rgba(30,52,170,.9);color:#fff}
+.statement .wrap{padding-top:64px;padding-bottom:72px}
+.label{font-size:13px;color:#C9D3FF}
+.statement p{margin:24px 0 0;font-size:21px;line-height:1.5;font-weight:400}
+.wall{margin-top:40px;padding-top:20px;border-top:1px solid #5B73E0;display:flex;justify-content:space-between;align-items:stretch;gap:16px}
+.wall-text{min-width:0;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;line-height:1.5;color:#C9D3FF}
+.wall-text i{font-size:14px;font-weight:500;color:#fff}
+.wall img{flex:none;width:168px;height:168px;object-fit:cover;box-shadow:0 12px 28px -14px rgba(0,0,0,.7)}
+.person{padding-top:56px;padding-bottom:48px}
+.tag{font-size:14px}
+.tag.right{text-align:right}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:16px;margin-top:16px}
+.row img{width:100%;object-fit:cover;box-shadow:0 1px 2px rgba(0,0,0,.3),0 18px 40px -18px rgba(0,0,0,.8)}
+.row .txt{min-width:0;overflow-wrap:break-word;color:#fff}
+.row h2{margin:0;font-size:26px;line-height:1.12;font-weight:600}
+.row p{margin:14px 0 0;font-size:17px;line-height:1.5}
+.row.flip{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.row.flip img{grid-column:2;grid-row:1;aspect-ratio:3/4;object-position:60% 20%}
+.row.flip .txt{grid-column:1;grid-row:1}
+.row.flip h2{font-size:28px}
+.row.flip p{font-size:18px}
+.about{border-top:1px solid rgba(238,242,255,.2)}
+.contact{margin-top:32px;font-size:13px;line-height:1.8}
+.insta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;margin:12px 0 24px;border:1px solid #EEF2FF;border-radius:14px;color:#EEF2FF;text-decoration:none;font-size:14px}
+.insta:hover{background:rgba(255,255,255,.1)}
+.copy{font-size:13px;padding-bottom:24px}
+.bar{position:sticky;bottom:0;z-index:6;max-width:720px;margin:0 auto;padding:0 16px calc(16px + env(safe-area-inset-bottom))}
+.bar-inner{display:flex;align-items:center;gap:14px;min-height:52px;border-radius:14px;font-size:13px}
+.bar .hint{justify-content:center;gap:10px;padding:8px 12px;background:rgba(242,245,255,.92);border:1px solid #05070F;color:#05070F;font-size:14px;text-align:center}
+.bar .player{background:#0B1030;color:#EEF2FF;padding:0 6px 0 16px;box-shadow:0 8px 24px -12px rgba(0,0,0,.7)}
+.player .meta{flex:1;min-width:0}
+.player .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{height:2px;background:#2C356A;margin-top:8px}
+.track div{width:0;height:2px;background:#EEF2FF}
+.player button{width:44px;height:44px;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}
+html[lang="ru"] .statement p{font-size:20px}
+html[lang="hy"] .statement p{font-size:18px;line-height:1.6}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+.in-img{animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+.in-txt{animation:rise 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.rv-soft{animation:settle linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><img src="painting.jpg" alt=""></div>
+<audio id="music" src="music.m4a" preload="auto"></audio>
+
+<div class="page">
+<header class="wrap hero">
+<div class="top">
+<span data-t="artist">Emil Kapinos</span>
+<div class="langs" role="group" data-t-label="langLabel" aria-label="Language">
+<button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+<button type="button" data-lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+<button type="button" data-lang="hy" aria-pressed="false" aria-label="Հայերեն">HY</button>
+</div>
+</div>
+<img class="in-img" src="painting.jpg" data-t-alt="altPainting" alt="" width="1205" height="1587">
+<h1 class="in-txt">I’m Going Slightly Mad</h1>
+</header>
+
+<main>
+<section class="statement">
+<div class="wrap">
+<div class="label rv" data-t="statementLabel">Statement</div>
+<p class="rv" data-t="statement"></p>
+<div class="wall rv">
+<div class="wall-text">
+<div><i>I’m Going Slightly Mad</i></div>
+<div data-t="medium"></div>
+<div data-t="size"></div>
+</div>
+<img src="detail-tear.jpg" data-t-alt="altDetail" alt="" loading="lazy" width="600" height="600">
+</div>
+</div>
+</section>
+
+<section class="wrap person">
+<div class="tag rv" data-t="inspLabel">Inspiration</div>
+<div class="row">
+<img class="rv-soft" src="queen-single.jpg" alt="Queen, I’m Going Slightly Mad single cover" loading="lazy" width="600" height="600" style="aspect-ratio:1/1">
+<div class="txt rv">
+<h2>Queen</h2>
+<p data-t="inspText"></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="wrap person about">
+<div class="tag right rv" data-t="aboutLabel">About the artist</div>
+<div class="row flip">
+<img class="rv-soft" src="emil-concert.jpg" data-t-alt="aboutAlt" alt="" loading="lazy" width="1197" height="1496">
+<div class="txt rv">
+<h2 data-t="artist">Emil Kapinos</h2>
+<p data-t="aboutText"></p>
+</div>
+</div>
+<div class="contact rv" data-t="enquiries">Enquiries about this work</div>
+<a class="insta rv" href="https://www.instagram.com/p/DOuzJ6BDGgO/" target="_blank" rel="noopener">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EEF2FF" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="#EEF2FF" stroke="none"/></svg>
+Instagram
+</a>
+<div class="copy" data-t="copyright"></div>
+</footer>
+
+<div class="bar">
+<div class="bar-inner hint" id="hint" aria-hidden="true">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#05070F" stroke-width="1.6" style="flex:none"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
+<span data-t="tap">Tap anywhere to enter — sound on</span>
+</div>
+<div class="bar-inner player" id="player" hidden>
+<div class="meta">
+<div class="name">Queen · I’m Going Slightly Mad</div>
+<div class="track"><div id="progress"></div></div>
+</div>
+<button type="button" id="toggle" aria-label="Pause">
+<svg id="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="#EEF2FF" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+<svg id="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="#EEF2FF" aria-hidden="true" hidden><path d="M7 5l12 7-12 7z"/></svg>
+</button>
+</div>
+</div>
+</div>
+
+<script>
+const T = {
+  en: {
+    langLabel: 'Language', artist: 'Emil Kapinos',
+    medium: 'Acrylic on canvas', size: '60 × 40 cm',
+    altPainting: 'A face drawn in thin white lines on black, with one blue eye and a single tear, between a smiling and a crying blue mask; a blue balloon floats above.',
+    tap: 'Tap anywhere to enter — sound on',
+    play: 'Play the music', pause: 'Pause the music',
+    statementLabel: 'Statement',
+    statement: 'Caught between the smiling and crying masks lies a face devoid of feeling. The mind is torn: how to respond to the madness of the world when emptiness reigns within? A single tear betrays the pain hidden behind indifference, turning existence into an absurd theater.',
+    altDetail: 'Detail: the blue eye inside a white ring, and the tear running down.',
+    inspLabel: 'Inspiration',
+    inspText: '“I’m Going Slightly Mad,” from the album Innuendo (1991).',
+    aboutLabel: 'About the artist', aboutAlt: 'Emil Kapinos playing the cello on stage, looking up.',
+    aboutText: 'Emil Kapinos is a cellist of the National Philharmonic Orchestra. Painting is where Emil looks for what music gives on stage: a feeling that words cannot hold.',
+    enquiries: 'Enquiries about this work', copyright: '© Emil Kapinos. Photographs of the painting by the artist.'
+  },
+  ru: {
+    langLabel: 'Язык', artist: 'Эмиль Капинос',
+    medium: 'Холст, акрил', size: '60 × 40 см',
+    altPainting: 'Лицо, нарисованное тонкими белыми линиями на чёрном, с одним синим глазом и одной слезой, между улыбающейся и плачущей синими масками; вверху синий воздушный шар.',
+    tap: 'Коснитесь экрана, чтобы войти — со звуком',
+    play: 'Включить музыку', pause: 'Пауза',
+    statementLabel: 'О работе',
+    statement: 'Между улыбающейся и плачущей масками замерло лицо, лишенное чувств. Разум расколот: как откликнуться на безумие мира, когда внутри лишь пустота? Одна слеза выдает живую боль, скрытую за равнодушием, превращая жизнь в абсурдный театр.',
+    altDetail: 'Деталь: синий глаз в белом круге и стекающая слеза.',
+    inspLabel: 'Вдохновение',
+    inspText: '«I’m Going Slightly Mad» из альбома Innuendo (1991).',
+    aboutLabel: 'Об авторе', aboutAlt: 'Эмиль Капинос играет на виолончели на сцене, глядя вверх.',
+    aboutText: 'Эмиль Капинос — виолончелист Национального филармонического оркестра. В живописи Эмиль ищет то же, что дарит музыка на сцене: чувство, которое не вмещается в слова.',
+    enquiries: 'Вопросы о работе', copyright: '© Эмиль Капинос. Фотографии картины — автора.'
+  },
+  hy: {
+    langLabel: 'Լեզու', artist: 'Էմիլ Կապինոս',
+    medium: 'Կտավ, ակրիլ', size: '60 × 40 սմ',
+    altPainting: 'Սև ֆոնի վրա բարակ սպիտակ գծերով դեմք՝ մեկ կապույտ աչքով և մեկ արցունքով, ժպտացող և լացող կապույտ դիմակների միջև, վերևում՝ կապույտ փուչիկ։',
+    tap: 'Հպեք ցանկացած տեղ՝ մտնելու համար — ձայնով',
+    play: 'Միացնել երաժշտությունը', pause: 'Դադար',
+    statementLabel: 'Մտահղացում',
+    statement: 'Ժպտացող և լացող դիմակների միջև սառել է զգացմունքներից զուրկ մի դեմք։ Միտքը երկփեղկված է. ինչպե՞ս արձագանքել աշխարհի խելագարությանը, երբ ներսում միայն դատարկություն է։ Մեկ արցունքը մատնում է անտարբերության հետևում թաքնված ցավը՝ գոյությունը վերածելով աբսուրդային թատրոնի։',
+    altDetail: 'Դետալ. կապույտ աչքը սպիտակ օղակի մեջ և ներքև հոսող արցունքը։',
+    inspLabel: 'Ներշնչանք',
+    inspText: '«I’m Going Slightly Mad»՝ Innuendo ալբոմից (1991)։',
+    aboutLabel: 'Հեղինակի մասին', aboutAlt: 'Էմիլ Կապինոսը նվագում է թավջութակ բեմում՝ հայացքը վերև։',
+    aboutText: 'Էմիլ Կապինոսը Ազգային ֆիլհարմոնիկ նվագախմբի թավջութակահար է։ Նկարչության մեջ Էմիլը փնտրում է այն, ինչ երաժշտությունն է տալիս բեմում՝ զգացում, որ չի տեղավորվում բառերի մեջ։',
+    enquiries: 'Կտավի վերաբերյալ հարցերի համար', copyright: '© Էմիլ Կապինոս։ Կտավի լուսանկարները՝ հեղինակի։'
+  }
+};
+
+let lang = 'en';
+const audio = document.getElementById('music');
+const hint = document.getElementById('hint');
+const player = document.getElementById('player');
+const toggle = document.getElementById('toggle');
+const progress = document.getElementById('progress');
+const iconPlay = document.getElementById('icon-play');
+const iconPause = document.getElementById('icon-pause');
+
+function setLang(l) {
+  lang = l;
+  const t = T[l];
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t]; });
+  document.querySelectorAll('[data-t-alt]').forEach(el => { el.alt = t[el.dataset.tAlt]; });
+  document.querySelectorAll('[data-t-label]').forEach(el => { el.setAttribute('aria-label', t[el.dataset.tLabel]); });
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  updateButton();
+  try { localStorage.setItem('lang', l); } catch (e) {}
+}
+
+function updateButton() {
+  const playing = !audio.paused && !audio.ended;
+  iconPause.hidden = !playing;
+  iconPlay.hidden = playing;
+  toggle.setAttribute('aria-label', playing ? T[lang].pause : T[lang].play);
+}
+
+document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); setLang(b.dataset.lang); }));
+
+let entered = false;
+function enter() {
+  if (entered) return;
+  entered = true;
+  hint.hidden = true;
+  player.hidden = false;
+  audio.currentTime = 0;
+  const p = audio.play();
+  if (p && p.catch) p.catch(updateButton);
+}
+document.addEventListener('pointerdown', e => { if (!e.target.closest('[data-lang], #toggle')) enter(); }, { capture: true });
+document.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') enter(); });
+
+toggle.addEventListener('click', () => {
+  if (audio.paused || audio.ended) { if (audio.ended) audio.currentTime = 0; audio.play(); }
+  else audio.pause();
+});
+['play', 'pause', 'ended'].forEach(ev => audio.addEventListener(ev, updateButton));
+audio.addEventListener('timeupdate', () => {
+  if (audio.duration) progress.style.width = (audio.currentTime / audio.duration * 100) + '%';
+});
+
+let saved = 'en';
+try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+setLang(T[saved] ? saved : 'en');
+</script>
+</body>
+</html>
